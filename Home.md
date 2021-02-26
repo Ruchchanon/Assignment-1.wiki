@@ -9,13 +9,18 @@
 ![](https://github.com/Ruchchanon/Assignment-1/blob/main/image_jenkins/5.1_1-3.png)
 
 4.จากนั้นสร้างงานจาก jerkin ใส่ชื่อและเลือกลักษณะงาน
+![](https://github.com/Ruchchanon/Assignment-1/blob/main/image_jenkins/5.1_4.png)
 
 
 5.ในส่วน Source Code Management นี้จะนำ Repository URL จาก github มาใส่
+
 6.และในที่ build triggers ในส่วน Poll SCM จะใส่ * * * * * และกด Save
+![](https://github.com/Ruchchanon/Assignment-1/blob/main/image_jenkins/5.1_5-6.png)
 
 
 7.จานั้นกด Build now และเช็คตรง Build History ว่ามี update หรือไม่ 
+![](https://github.com/Ruchchanon/Assignment-1/blob/main/image_jenkins/5.1_7.png)
 
 
 8.กดที่ workspace เพื่อตรวจสอบว่า Job นี้ได้ pull code ลงมาหรือไม่ ในที่นี้เป็นอันถูกต้อง
+![](https://github.com/Ruchchanon/Assignment-1/blob/main/image_jenkins/5.1_8.png )
