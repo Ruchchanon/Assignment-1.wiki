@@ -24,3 +24,48 @@
 
 8.กดที่ workspace เพื่อตรวจสอบว่า Job นี้ได้ pull code ลงมาหรือไม่ ในที่นี้เป็นอันถูกต้อง
 ![](https://github.com/Ruchchanon/Assignment-1/blob/main/image_jenkins/5.1_8.png )
+
+ข้อ 5.2
+
+1.ทำการเขียน script ที่จะใช้ test ในที่นี้จะใช้ไฟล์ที่ชื่อ test.py
+![](https://github.com/Ruchchanon/Assignment-1/blob/main/image_jenkins/5.2_1.png)
+
+2.นำไฟล์อัพขึ้น repository 
+![](https://github.com/Ruchchanon/Assignment-1/blob/main/image_jenkins/5.2_2.png)
+
+3.ทำการ config ต่างๆเพื่อให้ทำการ complie code ให้ ซึ่งในจะใส่ช่อง Execute Windows batch command ว่า python test.py เพื่อให้ทำการ run ไฟล์
+![](https://github.com/Ruchchanon/Assignment-1/blob/main/image_jenkins/5.2_3.png )
+
+4.จากนั้นทำการ save และ กด Build now จะเห็นว่ามีไฟล์ test.py มาอยู่ใน workspace เรียบร้อย
+![](https://github.com/Ruchchanon/Assignment-1/blob/main/image_jenkins/5.2_4.png )
+
+5.ที่หน้า Build History เมื่อ click ดู build ล่าสุดและกด console output จะแสดงผลลัพธ์
+![](https://github.com/Ruchchanon/Assignment-1/blob/main/image_jenkins/5.2_5.png)
+
+
+ข้อ 5.3 และ 5.4
+
+
+1.ทำการเขียน script ที่จะใช้ทดสอบ robot framework ในที่นี้จะใช้ไฟล์ที่ชื่อ test_robot.robot
+![](https://github.com/Ruchchanon/Assignment-1/blob/main/image_jenkins/5.3-5.4_1.png)
+
+2.สร้าง folder robotframework เพื่อเก็บ test_robot.robot  และอัพ folder ขึ้น repository 
+![](https://github.com/Ruchchanon/Assignment-1/blob/main/image_jenkins/5.3-5.4_2.png)
+
+![](https://github.com/Ruchchanon/Assignment-1/blob/main/image_jenkins/5.3-5.4_2_1.png)
+
+3.ทำการ config ต่างๆเพื่อให้ทำการ complie code ให้ ซึ่งในจะใส่ช่อง Execute Windows batch command ว่า 
+cd robotframework เพื่ออ้าง path
+และrobot test_robot.robot เพื่อให้ทำการ run ไฟล์
+
+![](https://github.com/Ruchchanon/Assignment-1/blob/main/image_jenkins/5.3-5.4_3.png )
+
+
+4.จากนั้นทำการ save และ กด Build now จะเห็นว่ามี folder robotframework มาอยู่ใน workspace เรียบร้อย
+![](https://github.com/Ruchchanon/Assignment-1/blob/main/image_jenkins/5.3-5.4_4.png)
+
+
+5.ที่หน้า Build History เมื่อ click ดู build ล่าสุดและกด console output จะแสดงผลลัพธ์
+![](https://github.com/Ruchchanon/Assignment-1/blob/main/image_jenkins/5.3-5.4_5.png )
+
+
